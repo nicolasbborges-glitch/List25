@@ -1,0 +1,8 @@
+package instrumentos;
+
+public class Piano extends Instrumento {
+    @Override
+    public void tocar() {
+        System.out.println("Piano tocando melodias elegantes.");
+    }
+}
